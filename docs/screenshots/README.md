@@ -1,6 +1,8 @@
-# Program Screenshots
+# Program Screenshot Previews
 
-Add screenshots of the program running in the terminal here before final submission.
+This folder contains two SVG visual previews used in the main project README:
 
-Suggested screenshot:
-- `student-management-output.png` — shows student details, course average GPA, highest-credit student, honors count, and total credits.
+- `run-output.svg` — illustrates the expected console output of the Student Management System.
+- `main-java-overview.svg` — illustrates the structure and key operations of the `Main.java` class.
+
+Open the main [README](../../README.md) to view both previews in context.
