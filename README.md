@@ -105,7 +105,7 @@ Total Credits Earned: 270
 
 ## 6. Program Screenshots
 
-The following SVG previews are included in the repository:
+The following SVG visual previews are included in the repository. They are illustrative previews, not captured screenshots from an actual IDE or terminal session:
 
 ### Console Output
 ![Program console output](docs/screenshots/run-output.svg)
