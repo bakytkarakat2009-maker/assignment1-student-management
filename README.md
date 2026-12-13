@@ -12,7 +12,8 @@ assignment1-student-management/
 │   └── Main.java
 ├── docs/
 │   └── screenshots/
-│       └── README.md
+│       ├── run-output.svg
+│       └── main-java-overview.svg
 ├── README.md
 └── .gitignore
 ```
@@ -38,6 +39,14 @@ The program's sample data produces:
 - Honors students (GPA >= 3.5): **3**
 - Highest GPA student: **Amina (3.95)**
 - Highest-credit student: **Madina (66 credits)**
+
+## Program Screenshots
+
+### Console Output
+![Program console output](docs/screenshots/run-output.svg)
+
+### Main Java Class Overview
+![Main Java class overview](docs/screenshots/main-java-overview.svg)
 
 ## How to Compile and Run
 Open a terminal in the project folder and run:
